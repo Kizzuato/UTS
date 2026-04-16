@@ -1,0 +1,7 @@
+main
+reports.db
+.git
+.github
+Dockerfile
+.dockerignore
+vendor/
